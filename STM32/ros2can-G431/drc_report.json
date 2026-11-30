@@ -1,0 +1,392 @@
+** Drc report for ros2can-G431.kicad_pcb **
+** Created on 2026-11-30T21:33:00 **
+** Report includes: Errors, Warnings **
+
+** Found 105 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: 基板の設定のコートヤードの制約; error
+    @(110.4000 mm, 103.4000 mm): Footprint J2
+    @(123.5000 mm, 103.4000 mm): Footprint J3
+[courtyards_overlap]: Courtyards overlap
+    Rule: 基板の設定のコートヤードの制約; error
+    @(110.4000 mm, 103.4000 mm): Footprint J2
+    @(104.4500 mm, 117.5000 mm): Footprint J4
+[courtyards_overlap]: Courtyards overlap
+    Rule: 基板の設定のコートヤードの制約; error
+    @(104.4500 mm, 131.0000 mm): Footprint J5
+    @(110.6000 mm, 128.5000 mm): Footprint J12
+[courtyards_overlap]: Courtyards overlap
+    Rule: 基板の設定のコートヤードの制約; error
+    @(104.4500 mm, 131.0000 mm): Footprint J5
+    @(109.3000 mm, 133.9000 mm): Footprint J13
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(123.9830 mm, 109.2392 mm): Track [/GND] on F.Cu, length 2.8478 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(129.1870 mm, 118.7255 mm): Track [/GND] on F.Cu, length 0.0346 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(128.2733 mm, 118.7500 mm): Track [/GND] on F.Cu, length 0.0909 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(128.7758 mm, 111.6949 mm): Track [/GND] on F.Cu, length 0.2732 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(114.8678 mm, 104.7012 mm): Track [/GND] on F.Cu, length 0.1778 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.8808 mm, 110.5092 mm): Track [/GND] on F.Cu, length 0.9110 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(126.8308 mm, 109.2392 mm): Track [/GND] on F.Cu, length 0.9110 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(128.7758 mm, 111.4217 mm): Track [/GND] on F.Cu, length 1.1943 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(131.2056 mm, 118.7255 mm): Track [/GND] on F.Cu, length 2.0186 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(115.0456 mm, 104.7012 mm): Track [/GND] on F.Cu, length 0.3236 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.2084 mm, 110.5092 mm): Track [/GND] on F.Cu, length 0.6724 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(128.6772 mm, 118.7500 mm): Track [/GND] on F.Cu, length 0.4039 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(110.5700 mm, 133.9734 mm): Track [/GND] on B.Cu, length 0.7462 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(110.5700 mm, 134.7196 mm): Track [/GND] on B.Cu, length 0.1844 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(129.5888 mm, 111.7608 mm): Track [/3V3] on F.Cu, length 1.6590 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(128.2873 mm, 113.0308 mm): Track [/3V3] on F.Cu, length 0.0315 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(138.6979 mm, 125.8583 mm): Track [/ENC4_A] on F.Cu, length 3.0801 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(129.1870 mm, 121.2745 mm): Track [/ENC4_A] on F.Cu, length 0.0346 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(130.8113 mm, 121.2745 mm): Track [/ENC4_A] on F.Cu, length 1.6243 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(135.6178 mm, 125.8583 mm): Track [/ENC4_A] on F.Cu, length 1.8341 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(128.7968 mm, 110.4908 mm): Track [/CANL] on F.Cu, length 0.6776 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(128.1192 mm, 110.4908 mm): Track [/CANL] on F.Cu, length 0.9110 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(108.1467 mm, 124.6752 mm): Track [/ENC2_A] on B.Cu, length 3.5486 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(104.5981 mm, 124.6752 mm): Track [/ENC2_A] on B.Cu, length 0.2094 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(118.9404 mm, 128.6227 mm): Track [/NRST] on F.Cu, length 0.1787 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.8395 mm, 124.0518 mm): Track [/NRST] on F.Cu, length 0.1087 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(123.1758 mm, 122.7155 mm): Track [/NRST] on F.Cu, length 1.8898 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(116.8177 mm, 126.5000 mm): Track [/NRST] on F.Cu, length 3.0020 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(118.9998 mm, 118.7255 mm): Track [/LED] on F.Cu, length 1.8132 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(120.8130 mm, 118.7255 mm): Track [/LED] on F.Cu, length 0.0346 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.5100 mm, 120.7500 mm): Track [/HSE_OUT] on F.Cu, length 0.0549 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.5488 mm, 120.7112 mm): Track [/HSE_OUT] on F.Cu, length 0.3517 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(104.5762 mm, 116.3238 mm): Track [/ENC1_A] on F.Cu, length 0.1051 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(108.7222 mm, 116.3238 mm): Track [/ENC1_A] on F.Cu, length 4.1460 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(102.6195 mm, 118.6762 mm): Track [/ENC1_B] on F.Cu, length 1.2650 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(103.1498 mm, 112.0206 mm): Track [/ENC1_B] on F.Cu, length 0.3530 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(103.1498 mm, 110.0378 mm): Track [/ENC1_B] on F.Cu, length 1.9828 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(119.8888 mm, 122.1799 mm): Track [/ENC1_B] on F.Cu, length 0.0991 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(103.8845 mm, 118.6762 mm): Track [/ENC1_B] on F.Cu, length 2.5066 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(119.9589 mm, 122.2500 mm): Track [/ENC1_B] on F.Cu, length 0.8786 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(119.4067 mm, 122.7745 mm): Track [/MULTI1] on F.Cu, length 1.4063 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(120.8130 mm, 122.7745 mm): Track [/MULTI1] on F.Cu, length 0.0346 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(110.1805 mm, 126.2719 mm): Track [/MULTI1] on B.Cu, length 5.4918 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(105.7502 mm, 130.1604 mm): Track [/MULTI1] on B.Cu, length 0.6221 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(107.0651 mm, 131.4753 mm): Track [/MULTI1] on B.Cu, length 1.8595 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(107.1867 mm, 126.2719 mm): Track [/MULTI1] on B.Cu, length 2.9938 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(120.7590 mm, 128.7818 mm): Track [/MULTI2] on F.Cu, length 1.9457 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(122.0000 mm, 130.6394 mm): Track [/MULTI2] on F.Cu, length 0.0339 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(120.7590 mm, 128.8011 mm): Track [/MULTI2] on F.Cu, length 0.0193 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.9760 mm, 130.6634 mm): Track [/MULTI2] on F.Cu, length 0.4374 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.2922 mm, 127.1056 mm): Track [/MULTI3] on F.Cu, length 0.3185 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(121.6107 mm, 127.1056 mm): Track [/MULTI3] on F.Cu, length 0.1865 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(117.8156 mm, 129.5633 mm): Track [/SWCLK] on B.Cu, length 0.6370 mm
+[track_width]: トラック幅 (基板の設定の制約 最小幅 0.2000 mm; 現状 0.1874 mm)
+    Rule: ネットクラス 'Default'; error
+    @(117.3652 mm, 130.0137 mm): Track [/SWCLK] on B.Cu, length 0.4863 mm
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー B.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on B.Cu, priority 0
+    @(112.9000 mm, 103.4000 mm): PTH pad 2 [/GND] of J2
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー B.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on B.Cu, priority 0
+    @(104.4500 mm, 128.5000 mm): PTH pad 2 [/GND] of J5
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー F.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(145.5500 mm, 126.0000 mm): PTH pad 2 [/GND] of J7
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー F.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [/GND] on F.Cu, priority 0
+    @(116.6000 mm, 117.8500 mm): Pad 2 [/GND] of Y1 on F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(148.0000 mm, 150.0000 mm): Segment on Edge.Cuts
+    @(132.3000 mm, 148.3000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(148.0000 mm, 150.0000 mm): Segment on Edge.Cuts
+    @(141.7000 mm, 148.3000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(102.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(114.1500 mm, 99.8500 mm): Reference field of J2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(102.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(127.2500 mm, 99.8500 mm): Reference field of J3
+[lib_footprint_issues]: フットプリント 'MountingHole_3.2mm' がライブラリ'MountingHole'に見つかりません
+    Local override; warning
+    @(103.5000 mm, 103.5000 mm): Footprint MH1
+[lib_footprint_issues]: フットプリント 'MountingHole_3.2mm' がライブラリ'MountingHole'に見つかりません
+    Local override; warning
+    @(146.5000 mm, 146.5000 mm): Footprint MH4
+[lib_footprint_issues]: フットプリント 'MountingHole_3.2mm' がライブラリ'MountingHole'に見つかりません
+    Local override; warning
+    @(103.5000 mm, 146.5000 mm): Footprint MH3
+[lib_footprint_issues]: フットプリント 'MountingHole_3.2mm' がライブラリ'MountingHole'に見つかりません
+    Local override; warning
+    @(146.5000 mm, 103.5000 mm): Footprint MH2
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(131.0000 mm, 110.0700 mm): Reference field of C13
+    @(130.8594 mm, 110.0100 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(120.9400 mm, 100.9400 mm): Rectangle of J3 on F.Silkscreen
+    @(133.6200 mm, 103.4000 mm): Reference field of JP1
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(133.6200 mm, 103.4000 mm): Reference field of JP1
+    @(133.5500 mm, 103.2000 mm): Segment of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(116.5000 mm, 122.5700 mm): Reference field of C4
+    @(116.3594 mm, 122.0100 mm): Segment of C7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(121.8594 mm, 128.5100 mm): Segment of C6 on F.Silkscreen
+    @(122.0000 mm, 129.0700 mm): Reference field of FB1
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(128.6000 mm, 126.5700 mm): Reference field of C2
+    @(129.8200 mm, 128.0000 mm): Reference field of C10
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(119.2000 mm, 141.4000 mm): Segment of J9 on F.Silkscreen
+    @(123.5000 mm, 142.0000 mm): Reference field of J11
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(123.5000 mm, 142.0000 mm): Reference field of J11
+    @(127.8000 mm, 141.4000 mm): Segment of J9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(118.4400 mm, 136.1900 mm): Rectangle of J9 on F.Silkscreen
+    @(123.5000 mm, 142.0000 mm): Reference field of J11
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(131.0000 mm, 138.0700 mm): Reference field of R3
+    @(130.7627 mm, 138.0225 mm): Segment of R2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(120.9400 mm, 100.9400 mm): Rectangle of J3 on F.Silkscreen
+    @(125.0000 mm, 107.1000 mm): Reference field of U3
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(107.8900 mm, 127.0900 mm): Segment of J12 on F.Silkscreen
+    @(101.9900 mm, 133.5600 mm): Rectangle of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(107.8900 mm, 127.0900 mm): Segment of J12 on F.Silkscreen
+    @(101.9900 mm, 133.5600 mm): Rectangle of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(107.8900 mm, 129.9100 mm): Segment of J12 on F.Silkscreen
+    @(101.9900 mm, 133.5600 mm): Rectangle of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(106.6000 mm, 128.5000 mm): Footprint text of J12 (-)
+    @(107.2000 mm, 132.8000 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(104.2500 mm, 132.8000 mm): Segment of J5 on F.Silkscreen
+    @(106.9200 mm, 133.9000 mm): Reference field of J13
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(106.9200 mm, 133.9000 mm): Reference field of J13
+    @(107.2000 mm, 132.8000 mm): Segment of J5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(112.5000 mm, 142.0000 mm): Reference field of J10
+    @(116.8000 mm, 141.4000 mm): Segment of J8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(112.5000 mm, 142.0000 mm): Reference field of J10
+    @(108.2000 mm, 141.4000 mm): Segment of J8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(112.5000 mm, 142.0000 mm): Reference field of J10
+    @(107.4400 mm, 136.1900 mm): Rectangle of J8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(112.5000 mm, 135.1000 mm): Reference field of J8
+    @(110.5700 mm, 135.2800 mm): Segment of J13 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.0000 mm, 110.0700 mm): Reference field of C13
+    @(131.7750 mm, 109.5000 mm): Pad 2 [/GND] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.0000 mm, 110.0700 mm): Reference field of C13
+    @(130.2250 mm, 109.5000 mm): Pad 1 [/5V0] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.5000 mm, 103.5000 mm): Reference field of MH2
+    @(146.5000 mm, 103.5000 mm): NPTH pad of MH2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(116.5000 mm, 122.5700 mm): Reference field of C4
+    @(117.2750 mm, 121.5000 mm): Pad 2 [/GND] of C7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(116.5000 mm, 122.5700 mm): Reference field of C4
+    @(115.7250 mm, 121.5000 mm): Pad 1 [/NRST] of C7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.5000 mm, 146.5000 mm): Reference field of MH4
+    @(146.5000 mm, 146.5000 mm): NPTH pad of MH4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.0000 mm, 138.0700 mm): Reference field of R3
+    @(130.1750 mm, 137.5000 mm): Pad 1 [/CC1] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.0000 mm, 138.0700 mm): Reference field of R3
+    @(131.8250 mm, 137.5000 mm): Pad 2 [/GND] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(103.5000 mm, 103.5000 mm): Reference field of MH1
+    @(103.5000 mm, 103.5000 mm): NPTH pad of MH1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(103.5000 mm, 146.5000 mm): Reference field of MH3
+    @(103.5000 mm, 146.5000 mm): NPTH pad of MH3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.5000 mm, 135.1000 mm): Reference field of J8
+    @(111.8400 mm, 133.9000 mm): PTH pad 2 [/SWCLK] of J13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(129.8200 mm, 128.0000 mm): Reference field of C10
+    @(129.3750 mm, 128.0000 mm): Pad 2 [/GND] of C2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.0000 mm, 129.0700 mm): Reference field of FB1
+    @(121.2250 mm, 128.0000 mm): Pad 1 [/3V3A] of C6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.0000 mm, 129.0700 mm): Reference field of FB1
+    @(122.7750 mm, 128.0000 mm): Pad 2 [/GND] of C6 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 4 Footprint errors **
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(103.5000 mm, 103.5000 mm): Footprint MH1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(146.5000 mm, 146.5000 mm): Footprint MH4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(103.5000 mm, 146.5000 mm): Footprint MH3
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(146.5000 mm, 103.5000 mm): Footprint MH2
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

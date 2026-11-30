@@ -1,0 +1,1292 @@
+{
+  "board": "C:\\Users\\tashi\\kicad-ws\\STM32\\ros2can-G431\\ros2can-G431.kicad_pcb",
+  "timestamp": "2026-11-30T22:17:32",
+  "total_violations": 46,
+  "violation_counts": {
+    "via_dangling": 4,
+    "silk_edge_clearance": 4,
+    "lib_footprint_issues": 4,
+    "silk_overlap": 19,
+    "silk_over_copper": 15
+  },
+  "severity_counts": {
+    "error": 0,
+    "warning": 46,
+    "info": 0
+  },
+  "category_counts": {
+    "violations": 46
+  },
+  "violations": [
+    {
+      "type": "via_dangling",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Via is not connected or connected on only one layer",
+      "location": {
+        "x": 135.176,
+        "y": 139.7194,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d3\u30a2 [/CC1] (F.Cu - B.Cu \u4e0a)",
+          "uuid": "7df70466-8c56-45b0-9285-bc9ae0c7cc65",
+          "pos": {
+            "x": 135.176,
+            "y": 139.7194
+          }
+        }
+      ]
+    },
+    {
+      "type": "via_dangling",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Via is not connected or connected on only one layer",
+      "location": {
+        "x": 110.4659,
+        "y": 111.2534,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d3\u30a2 [/LED] (F.Cu - B.Cu \u4e0a)",
+          "uuid": "65526756-e3b1-4a22-9e04-e47fba8f9bf8",
+          "pos": {
+            "x": 110.4659,
+            "y": 111.2534
+          }
+        }
+      ]
+    },
+    {
+      "type": "via_dangling",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Via is not connected or connected on only one layer",
+      "location": {
+        "x": 106.5582,
+        "y": 115.3093,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d3\u30a2 [/ENC1_A] (F.Cu - B.Cu \u4e0a)",
+          "uuid": "649c2424-0510-4700-b9be-8ef9ef7980eb",
+          "pos": {
+            "x": 106.5582,
+            "y": 115.3093
+          }
+        }
+      ]
+    },
+    {
+      "type": "via_dangling",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Via is not connected or connected on only one layer",
+      "location": {
+        "x": 117.9169,
+        "y": 122.4003,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d3\u30a2 [/ENC1_B] (F.Cu - B.Cu \u4e0a)",
+          "uuid": "faf39bf8-7e40-4078-aada-4504b24d4b1c",
+          "pos": {
+            "x": 117.9169,
+            "y": 122.4003
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 148.0,
+        "y": 150.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 (Edge.Cuts \u4e0a)",
+          "uuid": "c1e41702-ee23-42ec-af5e-927a96c7ed0b",
+          "pos": {
+            "x": 148.0,
+            "y": 150.0
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J1 \u3001F.Silkscreen \u4e0a",
+          "uuid": "4ee62a70-b5e7-4502-95e3-0fec3e1dd6f2",
+          "pos": {
+            "x": 132.3,
+            "y": 148.3
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 148.0,
+        "y": 150.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 (Edge.Cuts \u4e0a)",
+          "uuid": "c1e41702-ee23-42ec-af5e-927a96c7ed0b",
+          "pos": {
+            "x": 148.0,
+            "y": 150.0
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J1 \u3001F.Silkscreen \u4e0a",
+          "uuid": "0021ccf2-5d16-4d27-a50f-bc659c219e05",
+          "pos": {
+            "x": 141.7,
+            "y": 148.3
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 102.0,
+        "y": 100.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 (Edge.Cuts \u4e0a)",
+          "uuid": "5086ddb9-1a90-4e22-a767-765c90224ecb",
+          "pos": {
+            "x": 102.0,
+            "y": 100.0
+          }
+        },
+        {
+          "description": "J2\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "5b7e8dd1-00bf-44c6-bb8c-20cba9ca65dc",
+          "pos": {
+            "x": 115.15,
+            "y": 99.85
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 102.0,
+        "y": 100.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 (Edge.Cuts \u4e0a)",
+          "uuid": "5086ddb9-1a90-4e22-a767-765c90224ecb",
+          "pos": {
+            "x": 102.0,
+            "y": 100.0
+          }
+        },
+        {
+          "description": "J3\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "44e550d6-bd28-4fb6-8412-83a1c4a525e8",
+          "pos": {
+            "x": 128.65,
+            "y": 99.85
+          }
+        }
+      ]
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "category": "violations",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'MountingHole_3.2mm' \u304c\u30e9\u30a4\u30d6\u30e9\u30ea'MountingHole'\u306b\u898b\u3064\u304b\u308a\u307e\u305b\u3093",
+      "location": {
+        "x": 103.5,
+        "y": 103.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 MH1",
+          "uuid": "62267a8a-d94e-43f8-90d1-0083f9bc474c",
+          "pos": {
+            "x": 103.5,
+            "y": 103.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "category": "violations",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'MountingHole_3.2mm' \u304c\u30e9\u30a4\u30d6\u30e9\u30ea'MountingHole'\u306b\u898b\u3064\u304b\u308a\u307e\u305b\u3093",
+      "location": {
+        "x": 146.5,
+        "y": 146.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 MH4",
+          "uuid": "b16dd14a-2bba-46a4-b9eb-f104b5d7d3ca",
+          "pos": {
+            "x": 146.5,
+            "y": 146.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "category": "violations",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'MountingHole_3.2mm' \u304c\u30e9\u30a4\u30d6\u30e9\u30ea'MountingHole'\u306b\u898b\u3064\u304b\u308a\u307e\u305b\u3093",
+      "location": {
+        "x": 103.5,
+        "y": 146.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 MH3",
+          "uuid": "c97610d7-aa4a-472f-b2c5-5f3e7973908b",
+          "pos": {
+            "x": 103.5,
+            "y": 146.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "category": "violations",
+      "message": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 'MountingHole_3.2mm' \u304c\u30e9\u30a4\u30d6\u30e9\u30ea'MountingHole'\u306b\u898b\u3064\u304b\u308a\u307e\u305b\u3093",
+      "location": {
+        "x": 146.5,
+        "y": 103.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 MH2",
+          "uuid": "cd06da34-96cc-4dff-a2ea-42ce0e6001b0",
+          "pos": {
+            "x": 146.5,
+            "y": 103.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 119.2,
+        "y": 141.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J9 \u3001F.Silkscreen \u4e0a",
+          "uuid": "405652ec-21d0-43be-b5be-c93499db90c0",
+          "pos": {
+            "x": 119.2,
+            "y": 141.4
+          }
+        },
+        {
+          "description": "J11\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "a02e7165-dfbc-4639-9de9-10a4734ba051",
+          "pos": {
+            "x": 123.5,
+            "y": 142.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 123.5,
+        "y": 142.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "J11\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "a02e7165-dfbc-4639-9de9-10a4734ba051",
+          "pos": {
+            "x": 123.5,
+            "y": 142.0
+          }
+        },
+        {
+          "description": "\u77e9\u5f62 of J9 \u3001F.Silkscreen \u4e0a",
+          "uuid": "b3825845-ce1d-4110-a337-647018fc036c",
+          "pos": {
+            "x": 118.44,
+            "y": 136.19
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 127.8,
+        "y": 141.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J9 \u3001F.Silkscreen \u4e0a",
+          "uuid": "4e241e33-2cb9-4a05-8e6e-820bbeda6b16",
+          "pos": {
+            "x": 127.8,
+            "y": 141.4
+          }
+        },
+        {
+          "description": "J11\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "a02e7165-dfbc-4639-9de9-10a4734ba051",
+          "pos": {
+            "x": 123.5,
+            "y": 142.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 131.0,
+        "y": 138.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "R3\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "2c6cd1a3-cbcb-4e96-b325-7c09825f680f",
+          "pos": {
+            "x": 131.0,
+            "y": 138.07
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of R2 \u3001F.Silkscreen \u4e0a",
+          "uuid": "e916d192-2abf-4248-8d40-0b108d4fc059",
+          "pos": {
+            "x": 130.762742,
+            "y": 138.0225
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 128.6,
+        "y": 126.57,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C2\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "58f84029-d287-4d4e-9e0e-67259ceb3290",
+          "pos": {
+            "x": 128.6,
+            "y": 126.57
+          }
+        },
+        {
+          "description": "C10\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "75d982c4-a127-4e9e-a5f4-e1c954bf804d",
+          "pos": {
+            "x": 129.82,
+            "y": 128.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 121.85942,
+        "y": 128.51,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of C6 \u3001F.Silkscreen \u4e0a",
+          "uuid": "26c2d14f-cee5-4f2e-837e-975d2912bd43",
+          "pos": {
+            "x": 121.85942,
+            "y": 128.51
+          }
+        },
+        {
+          "description": "FB1\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "8b6e4de1-1f2a-4fda-8aa9-bb3773e43fee",
+          "pos": {
+            "x": 122.0,
+            "y": 129.07
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 120.6,
+        "y": 128.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "J12 \u306e\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 \u30c6\u30ad\u30b9\u30c8 ( + )",
+          "uuid": "5aa23773-6044-4bba-988f-79bbdf02983a",
+          "pos": {
+            "x": 120.6,
+            "y": 128.5
+          }
+        },
+        {
+          "description": "FB1\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "8b6e4de1-1f2a-4fda-8aa9-bb3773e43fee",
+          "pos": {
+            "x": 122.0,
+            "y": 129.07
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 131.0,
+        "y": 110.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C13\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "7b6b9b84-3ce5-402a-9042-2c181b3aa425",
+          "pos": {
+            "x": 131.0,
+            "y": 110.07
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of C12 \u3001F.Silkscreen \u4e0a",
+          "uuid": "ee1cdf34-926f-4d35-9277-acdd49809ad9",
+          "pos": {
+            "x": 130.85942,
+            "y": 110.01
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 122.34,
+        "y": 100.94,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u77e9\u5f62 of J3 \u3001F.Silkscreen \u4e0a",
+          "uuid": "aefd5257-08fa-42f5-807c-c31399353b94",
+          "pos": {
+            "x": 122.34,
+            "y": 100.94
+          }
+        },
+        {
+          "description": "U3\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "ea78f6f0-138b-4cc6-8efe-db8461758ead",
+          "pos": {
+            "x": 125.0,
+            "y": 107.1
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 122.34,
+        "y": 100.94,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u77e9\u5f62 of J3 \u3001F.Silkscreen \u4e0a",
+          "uuid": "aefd5257-08fa-42f5-807c-c31399353b94",
+          "pos": {
+            "x": 122.34,
+            "y": 100.94
+          }
+        },
+        {
+          "description": "JP1\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "be5abe88-1d72-4757-be6b-e922d2dfa5ef",
+          "pos": {
+            "x": 135.12,
+            "y": 103.4
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 135.12,
+        "y": 103.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "JP1\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "be5abe88-1d72-4757-be6b-e922d2dfa5ef",
+          "pos": {
+            "x": 135.12,
+            "y": 103.4
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J3 \u3001F.Silkscreen \u4e0a",
+          "uuid": "d2bb6ad1-f37f-4290-98c1-8dcb7b7d5e81",
+          "pos": {
+            "x": 134.95,
+            "y": 103.2
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 116.5,
+        "y": 122.57,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C4\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "694df26d-1590-4403-90dc-de9cce1d36e1",
+          "pos": {
+            "x": 116.5,
+            "y": 122.57
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of C7 \u3001F.Silkscreen \u4e0a",
+          "uuid": "f8ac128c-ca62-421d-b28e-226bfbc44af2",
+          "pos": {
+            "x": 116.35942,
+            "y": 122.01
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 108.02,
+        "y": 133.9,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "J13\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "4afa48c5-64b3-4115-8906-9c2795d07291",
+          "pos": {
+            "x": 108.02,
+            "y": 133.9
+          }
+        },
+        {
+          "description": "\u77e9\u5f62 of J5 \u3001F.Silkscreen \u4e0a",
+          "uuid": "a51a4c2b-1c1e-4bd6-b97c-d5566dab15e5",
+          "pos": {
+            "x": 101.99,
+            "y": 133.56
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 101.99,
+        "y": 133.56,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u77e9\u5f62 of J5 \u3001F.Silkscreen \u4e0a",
+          "uuid": "a51a4c2b-1c1e-4bd6-b97c-d5566dab15e5",
+          "pos": {
+            "x": 101.99,
+            "y": 133.56
+          }
+        },
+        {
+          "description": "J12 \u306e\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 \u30c6\u30ad\u30b9\u30c8 ( - )",
+          "uuid": "cc0aa6f8-4f9f-4e31-8b01-ceccd376ad62",
+          "pos": {
+            "x": 107.6,
+            "y": 128.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 107.6,
+        "y": 128.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "J12 \u306e\u30d5\u30c3\u30c8\u30d7\u30ea\u30f3\u30c8 \u30c6\u30ad\u30b9\u30c8 ( - )",
+          "uuid": "cc0aa6f8-4f9f-4e31-8b01-ceccd376ad62",
+          "pos": {
+            "x": 107.6,
+            "y": 128.5
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J5 \u3001F.Silkscreen \u4e0a",
+          "uuid": "e631c971-6ec0-4a9f-81c5-be3846220c4e",
+          "pos": {
+            "x": 107.2,
+            "y": 132.8
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 112.5,
+        "y": 135.1,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "J8\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "68d5c9e3-a295-48c3-8eb3-5eb238c9f598",
+          "pos": {
+            "x": 112.5,
+            "y": 135.1
+          }
+        },
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J13 \u3001F.Silkscreen \u4e0a",
+          "uuid": "e124849e-3da3-437c-aae2-e52fa84ac575",
+          "pos": {
+            "x": 111.67,
+            "y": 135.28
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 116.8,
+        "y": 141.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J8 \u3001F.Silkscreen \u4e0a",
+          "uuid": "c1701418-44d1-4c0a-9aab-f4dedf547431",
+          "pos": {
+            "x": 116.8,
+            "y": 141.4
+          }
+        },
+        {
+          "description": "J10\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "ff0dbccb-b1ae-4ce1-ab23-03be5748d5b9",
+          "pos": {
+            "x": 112.5,
+            "y": 142.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 107.44,
+        "y": 136.19,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u77e9\u5f62 of J8 \u3001F.Silkscreen \u4e0a",
+          "uuid": "60cb9a7d-282d-4c80-bc2e-9da849ee568e",
+          "pos": {
+            "x": 107.44,
+            "y": 136.19
+          }
+        },
+        {
+          "description": "J10\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "ff0dbccb-b1ae-4ce1-ab23-03be5748d5b9",
+          "pos": {
+            "x": 112.5,
+            "y": 142.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 108.2,
+        "y": 141.4,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "\u30bb\u30b0\u30e1\u30f3\u30c8 of J8 \u3001F.Silkscreen \u4e0a",
+          "uuid": "dcf2bab9-e379-453d-b5ac-1ed5eefcd086",
+          "pos": {
+            "x": 108.2,
+            "y": 141.4
+          }
+        },
+        {
+          "description": "J10\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "ff0dbccb-b1ae-4ce1-ab23-03be5748d5b9",
+          "pos": {
+            "x": 112.5,
+            "y": 142.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 146.5,
+        "y": 146.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "MH4\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "3c74944a-442c-440e-959f-d2da457a8cb8",
+          "pos": {
+            "x": 146.5,
+            "y": 146.5
+          }
+        },
+        {
+          "description": "MH4\u306eNPTH\u30d1\u30c3\u30c9",
+          "uuid": "df964cef-fa70-4900-b20d-7aa79cb919f4",
+          "pos": {
+            "x": 146.5,
+            "y": 146.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 131.0,
+        "y": 138.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "R3\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "2c6cd1a3-cbcb-4e96-b325-7c09825f680f",
+          "pos": {
+            "x": 131.0,
+            "y": 138.07
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 1 [/CC1] - R2 ( F.Cu \u4e0a)",
+          "uuid": "d6b01b7a-9e11-405b-a9cb-e1e85ef7d28a",
+          "pos": {
+            "x": 130.175,
+            "y": 137.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 131.0,
+        "y": 138.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "R3\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "2c6cd1a3-cbcb-4e96-b325-7c09825f680f",
+          "pos": {
+            "x": 131.0,
+            "y": 138.07
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 2 [/GND] - R2 ( F.Cu \u4e0a)",
+          "uuid": "7da8bf21-b41f-4867-b2bc-b74981426f7b",
+          "pos": {
+            "x": 131.825,
+            "y": 137.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 129.82,
+        "y": 128.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C10\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "75d982c4-a127-4e9e-a5f4-e1c954bf804d",
+          "pos": {
+            "x": 129.82,
+            "y": 128.0
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 2 [/GND] - C2 ( F.Cu \u4e0a)",
+          "uuid": "b6d223ed-fca9-487a-838d-fdecb2d21a03",
+          "pos": {
+            "x": 129.375,
+            "y": 128.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 122.0,
+        "y": 129.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "FB1\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "8b6e4de1-1f2a-4fda-8aa9-bb3773e43fee",
+          "pos": {
+            "x": 122.0,
+            "y": 129.07
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 1 [/3V3A] - C6 ( F.Cu \u4e0a)",
+          "uuid": "33d62f3c-c467-421f-9757-d3f46a0ff3d4",
+          "pos": {
+            "x": 121.225,
+            "y": 128.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 122.0,
+        "y": 129.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "FB1\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "8b6e4de1-1f2a-4fda-8aa9-bb3773e43fee",
+          "pos": {
+            "x": 122.0,
+            "y": 129.07
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 2 [/GND] - C6 ( F.Cu \u4e0a)",
+          "uuid": "fd0f9606-e060-4ec5-b61a-c40f61c7bc33",
+          "pos": {
+            "x": 122.775,
+            "y": 128.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 131.0,
+        "y": 110.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C13\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "7b6b9b84-3ce5-402a-9042-2c181b3aa425",
+          "pos": {
+            "x": 131.0,
+            "y": 110.07
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 1 [/5V0] - C12 ( F.Cu \u4e0a)",
+          "uuid": "d55c68ba-430a-4d51-9f5b-7714d06fc59d",
+          "pos": {
+            "x": 130.225,
+            "y": 109.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 116.5,
+        "y": 122.57,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C4\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "694df26d-1590-4403-90dc-de9cce1d36e1",
+          "pos": {
+            "x": 116.5,
+            "y": 122.57
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 2 [/GND] - C7 ( F.Cu \u4e0a)",
+          "uuid": "9d721bd0-5805-4293-9b5c-afb9d18721f5",
+          "pos": {
+            "x": 117.275,
+            "y": 121.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 116.5,
+        "y": 122.57,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C4\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "694df26d-1590-4403-90dc-de9cce1d36e1",
+          "pos": {
+            "x": 116.5,
+            "y": 122.57
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 1 [/NRST] - C7 ( F.Cu \u4e0a)",
+          "uuid": "ababd76a-657d-4ec8-807e-8e435ca74f90",
+          "pos": {
+            "x": 115.725,
+            "y": 121.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 114.1,
+        "y": 124.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "J12\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "d983d535-7609-4dd2-b20d-1c7daa6d4b82",
+          "pos": {
+            "x": 114.1,
+            "y": 124.5
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 1 [/3V3] - C4 ( F.Cu \u4e0a)",
+          "uuid": "1ad0a794-3f19-4b89-bcb1-52bca24dcd6d",
+          "pos": {
+            "x": 115.725,
+            "y": 124.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 103.5,
+        "y": 103.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "MH1\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "7c99f607-d30a-4632-bad4-6898af536a5e",
+          "pos": {
+            "x": 103.5,
+            "y": 103.5
+          }
+        },
+        {
+          "description": "MH1\u306eNPTH\u30d1\u30c3\u30c9",
+          "uuid": "c4d05484-4daf-4f37-a49c-b0fa220a2d68",
+          "pos": {
+            "x": 103.5,
+            "y": 103.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 112.5,
+        "y": 135.1,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "J8\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "68d5c9e3-a295-48c3-8eb3-5eb238c9f598",
+          "pos": {
+            "x": 112.5,
+            "y": 135.1
+          }
+        },
+        {
+          "description": "PTH\u30d1\u30c3\u30c9 2 [/SWCLK] (J13)",
+          "uuid": "64a0e811-43b5-4ec1-a131-5b63248a6819",
+          "pos": {
+            "x": 112.94,
+            "y": 133.9
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 103.5,
+        "y": 146.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "MH3\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "ffdf0313-59d8-4bca-a993-24cf15cb34f3",
+          "pos": {
+            "x": 103.5,
+            "y": 146.5
+          }
+        },
+        {
+          "description": "MH3\u306eNPTH\u30d1\u30c3\u30c9",
+          "uuid": "190ebbfb-e5c3-4575-8e22-e0c293b23c77",
+          "pos": {
+            "x": 103.5,
+            "y": 146.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 131.0,
+        "y": 110.07,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "C13\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "7b6b9b84-3ce5-402a-9042-2c181b3aa425",
+          "pos": {
+            "x": 131.0,
+            "y": 110.07
+          }
+        },
+        {
+          "description": "\u30d1\u30c3\u30c9 2 [/GND] - C12 ( F.Cu \u4e0a)",
+          "uuid": "3f87803d-3864-4bfa-b47f-00bd468b1b29",
+          "pos": {
+            "x": 131.775,
+            "y": 109.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 146.5,
+        "y": 103.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "MH2\u306e\u30ea\u30d5\u30a1\u30ec\u30f3\u30b9\u30d5\u30a3\u30fc\u30eb\u30c9",
+          "uuid": "974160d6-cc5c-43eb-aed7-1395cb359dd2",
+          "pos": {
+            "x": 146.5,
+            "y": 103.5
+          }
+        },
+        {
+          "description": "MH2\u306eNPTH\u30d1\u30c3\u30c9",
+          "uuid": "119db4e9-5464-45fd-a8c5-aca74569f039",
+          "pos": {
+            "x": 146.5,
+            "y": 103.5
+          }
+        }
+      ]
+    }
+  ]
+}
