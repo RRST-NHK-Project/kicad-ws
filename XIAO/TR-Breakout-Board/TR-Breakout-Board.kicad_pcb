@@ -382,7 +382,7 @@
 		(tags "RC Connector XT30")
 		(property "Reference" "J6"
 			(at 2.5 -4 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "81b8ce60-30a6-4ec2-9e83-b5d2b0f13b54")
 			(effects
 				(font
@@ -432,12 +432,6 @@
 		(path "/ad4e4959-3e75-44a5-bbc7-99e30e86f191")
 		(sheetname "/")
 		(sheetfile "TR-Breakout-Board.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -621,7 +615,7 @@
 			(uuid "2f504591-d28e-4d5c-8678-a1abe8025eb1")
 		)
 		(fp_text user "-"
-			(at -4 0 0)
+			(at -3.8 0 0)
 			(layer "F.SilkS")
 			(uuid "9a5aaaf8-3b0a-4911-acb5-ac3849435934")
 			(effects
@@ -632,7 +626,7 @@
 			)
 		)
 		(fp_text user "+"
-			(at 9 0 0)
+			(at 8.8 0 0)
 			(layer "F.SilkS")
 			(uuid "c1c593ee-9a6a-48bc-b604-0b0409a61521")
 			(effects
