@@ -1894,7 +1894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f00993f-ff02-4870-a642-dadfe17fa715")
-		(property "Reference" "TBD62003APG"
+		(property "Reference" "TBD62003APG1"
 			(at 102.87 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1998,7 +1998,7 @@
 		(instances
 			(project "TR-Breakout-Board"
 				(path "/846fb78a-eec3-4b5a-a38d-09adbf77b8fa"
-					(reference "TBD62003APG")
+					(reference "TBD62003APG1")
 					(unit 1)
 				)
 			)
