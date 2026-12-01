@@ -1,12 +1,12 @@
 G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*
-G04 #@! TF.CreationDate,2026-11-12T17:02:37+09:00*
+G04 #@! TF.CreationDate,2026-12-01T16:57:40+09:00*
 G04 #@! TF.ProjectId,XIAO-ESP32-S3-VAR,5849414f-2d45-4535-9033-322d53332d56,rev?*
 G04 #@! TF.SameCoordinates,Original*
 G04 #@! TF.FileFunction,Soldermask,Top*
 G04 #@! TF.FilePolarity,Negative*
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.6) date 2026-11-12 17:02:37*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-12-01 16:57:40*
 %MOMM*%
 %LPD*%
 G01*
