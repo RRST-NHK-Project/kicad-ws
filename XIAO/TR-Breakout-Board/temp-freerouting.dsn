@@ -1,0 +1,294 @@
+(pcb "C:\Users\minio\kicad-ws\XIAO\TR-Breakout-Board\temp-freerouting.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.6")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  97000 -70000  66000 -70000  66000 -35000  97000 -35000
+            97000 -70000)
+    )
+    (plane GND (polygon F.Cu 0  66000 -35000  97000 -35000  97000 -70000  66000 -70000
+            66000 -35000))
+    (plane GND (polygon B.Cu 0  66000 -35000  97000 -35000  97000 -70000  66000 -70000
+            66000 -35000))
+    (via "Via[0-1]_600:300_um")
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+      (place INPUT3 69285 -57920 front 90 (PN INPUT3))
+      (place INPUT2 69285 -49420 front 90 (PN INPUT2))
+      (place INPUT4 69285 -66420 front 90 (PN INPUT4))
+      (place INPUT1 69285 -40920 front 90 (PN INPUT1))
+    )
+    (component "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical"
+      (place J6 78985 -65520 front 0 (PN Conn_01x02_Pin))
+    )
+    (component "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical::1"
+      (place OUTPUT3 93610 -55470 front -90 (PN OUTPUT3))
+      (place OUTPUT1 93610 -38470 front -90 (PN OUTPUT1))
+      (place OUTPUT2 93610 -46970 front -90 (PN OUTPUT2))
+      (place OUTPUT4 93610 -63970 front -90 (PN OUTPUT4))
+    )
+    (component "Package_DIP:DIP-16_W7.62mm"
+      (place TBD62003APG1 77665 -38940 front 0 (PN ~))
+    )
+  )
+  (library
+    (image "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+      (outline (polygon signal 0  -2945 -3895  -2945 2845  5445 2845  5445 -3895))
+      (outline (path signal 120  -1600 2750  -2850 2750))
+      (outline (path signal 120  -2850 2750  -2850 1500))
+      (outline (path signal 120  5050 200  4300 200))
+      (outline (path signal 120  4300 200  4300 -2750))
+      (outline (path signal 120  -1800 200  -1800 -2750))
+      (outline (path signal 120  -2550 200  -1800 200))
+      (outline (path signal 120  4300 -2750  1250 -2750))
+      (outline (path signal 120  -1800 -2750  1250 -2750))
+      (outline (path signal 120  -2560 2460  -2560 -3510  5060 -3510  5060 2460  -2560 2460))
+      (outline (path signal 120  3250 2450  3250 1700  5050 1700  5050 2450  3250 2450))
+      (outline (path signal 120  750 2450  750 1700  1750 1700  1750 2450  750 2450))
+      (outline (path signal 120  -2550 2450  -2550 1700  -750 1700  -750 2450  -2550 2450))
+      (outline (path signal 100  -625 2350  0 1350))
+      (outline (path signal 100  0 1350  625 2350))
+      (outline (path signal 100  -2450 2350  -2450 -3400  4950 -3400  4950 2350  -2450 2350))
+      (pin RoundRect[A]Pad_1700.000000x2000.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Oval[A]Pad_1700.000000x2000.000000_um 2 2500 0)
+    )
+    (image "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical"
+      (outline (polygon signal 0  8095 -3095  -1398.31 -3095  -3095 -1797.53  -3095 1797.53
+            -1398.31 3095  8095 3095))
+      (outline (path signal 120  -2710 1410  -2710 -1410))
+      (outline (path signal 120  -2710 1410  -1010 2710))
+      (outline (path signal 120  -2710 -1410  -1010 -2710))
+      (outline (path signal 120  -1010 2710  7710 2710))
+      (outline (path signal 120  -1010 -2710  7710 -2710))
+      (outline (path signal 120  7710 2710  7710 -2710))
+      (outline (path signal 100  -2600 1300  -2600 -1300))
+      (outline (path signal 100  -2600 1300  -900 2600))
+      (outline (path signal 100  -2600 -1300  -900 -2600))
+      (outline (path signal 100  -900 2600  7600 2600))
+      (outline (path signal 100  -900 -2600  7600 -2600))
+      (outline (path signal 100  7600 2600  7600 -2600))
+      (pin RoundRect[A]Pad_3800.000000x3800.000000_762.892000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_3800.000000_um 2 5000 0)
+    )
+    (image "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical::1"
+      (outline (polygon signal 0  5445 2845  5445 -3895  -2945 -3895  -2945 2845))
+      (outline (path signal 120  -1800 -2750  1250 -2750))
+      (outline (path signal 120  4300 -2750  1250 -2750))
+      (outline (path signal 120  -2550 200  -1800 200))
+      (outline (path signal 120  -1800 200  -1800 -2750))
+      (outline (path signal 120  4300 200  4300 -2750))
+      (outline (path signal 120  5050 200  4300 200))
+      (outline (path signal 120  -2850 2750  -2850 1500))
+      (outline (path signal 120  -1600 2750  -2850 2750))
+      (outline (path signal 120  -2550 2450  -2550 1700  -750 1700  -750 2450  -2550 2450))
+      (outline (path signal 120  750 2450  750 1700  1750 1700  1750 2450  750 2450))
+      (outline (path signal 120  3250 2450  3250 1700  5050 1700  5050 2450  3250 2450))
+      (outline (path signal 120  -2560 2460  -2560 -3510  5060 -3510  5060 2460  -2560 2460))
+      (outline (path signal 100  0 1350  625 2350))
+      (outline (path signal 100  -625 2350  0 1350))
+      (outline (path signal 100  -2450 2350  -2450 -3400  4950 -3400  4950 2350  -2450 2350))
+      (pin RoundRect[A]Pad_1700.000000x2000.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Oval[A]Pad_1700.000000x2000.000000_um 2 2500 0)
+    )
+    (image "Package_DIP:DIP-16_W7.62mm"
+      (outline (polygon signal 0  8665 -19295  -1055 -19295  -1055 1515  8665 1515))
+      (outline (path signal 120  1160 1330  1160 -19110))
+      (outline (path signal 120  1160 -19110  6460 -19110))
+      (outline (path signal 120  2810 1330  1160 1330))
+      (outline (path signal 120  6460 1330  4810 1330))
+      (outline (path signal 120  6460 -19110  6460 1330))
+      (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
+            4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
+            4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
+            4100.08 310.465  3907.8 274.522  3712.2 274.522  3519.92 310.465
+            3337.52 381.127  3171.21 484.102  3026.65 615.883  2908.77 771.982
+            2821.58 947.084  2768.05 1135.23  2750 1330  2761.46 1365.27
+            2791.46 1387.06  2828.54 1387.06  2858.54 1365.27  2870 1330
+            2870 1237.42  2906.12 1055.81  2976.98 884.743  3079.86 730.785
+            3210.78 599.855  3364.74 496.983  3535.81 426.124  3717.42 390
+            3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
+            4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
+            4750 1330))
+      (outline (path signal 100  635 270  1635 1270))
+      (outline (path signal 100  635 -19050  635 270))
+      (outline (path signal 100  1635 1270  6985 1270))
+      (outline (path signal 100  6985 1270  6985 -19050))
+      (outline (path signal 100  6985 -19050  635 -19050))
+      (pin RoundRect[A]Pad_1600.000000x1600.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_1600.000000_um 2 0 -2540)
+      (pin Round[A]Pad_1600.000000_um 3 0 -5080)
+      (pin Round[A]Pad_1600.000000_um 4 0 -7620)
+      (pin Round[A]Pad_1600.000000_um 5 0 -10160)
+      (pin Round[A]Pad_1600.000000_um 6 0 -12700)
+      (pin Round[A]Pad_1600.000000_um 7 0 -15240)
+      (pin Round[A]Pad_1600.000000_um 8 0 -17780)
+      (pin Round[A]Pad_1600.000000_um 9 7620 -17780)
+      (pin Round[A]Pad_1600.000000_um 10 7620 -15240)
+      (pin Round[A]Pad_1600.000000_um 11 7620 -12700)
+      (pin Round[A]Pad_1600.000000_um 12 7620 -10160)
+      (pin Round[A]Pad_1600.000000_um 13 7620 -7620)
+      (pin Round[A]Pad_1600.000000_um 14 7620 -5080)
+      (pin Round[A]Pad_1600.000000_um 15 7620 -2540)
+      (pin Round[A]Pad_1600.000000_um 16 7620 0)
+    )
+    (padstack Round[A]Pad_1600.000000_um
+      (shape (circle F.Cu 1600))
+      (shape (circle B.Cu 1600))
+      (attach off)
+    )
+    (padstack Round[A]Pad_3800.000000_um
+      (shape (circle F.Cu 3800))
+      (shape (circle B.Cu 3800))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x2000.000000_um
+      (shape (path F.Cu 1700  0 -150  0 150))
+      (shape (path B.Cu 1700  0 -150  0 150))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_3800.000000x3800.000000_762.892000_um_0.000000_0
+      (shape (polygon F.Cu 0  -1902.89 1140  -1887.13 1294.27  -1831.41 1462.41  -1738.42 1613.17
+            -1613.17 1738.42  -1462.41 1831.41  -1294.27 1887.13  -1140 1902.89
+            1140 1902.89  1294.27 1887.13  1462.41 1831.41  1613.17 1738.42
+            1738.42 1613.17  1831.41 1462.41  1887.13 1294.27  1902.89 1140
+            1902.89 -1140  1887.13 -1294.27  1831.41 -1462.41  1738.42 -1613.17
+            1613.17 -1738.42  1462.41 -1831.41  1294.27 -1887.13  1140 -1902.89
+            -1140 -1902.89  -1294.27 -1887.13  -1462.41 -1831.41  -1613.17 -1738.42
+            -1738.42 -1613.17  -1831.41 -1462.41  -1887.13 -1294.27  -1902.89 -1140
+            -1902.89 1140))
+      (shape (polygon B.Cu 0  -1902.89 1140  -1887.13 1294.27  -1831.41 1462.41  -1738.42 1613.17
+            -1613.17 1738.42  -1462.41 1831.41  -1294.27 1887.13  -1140 1902.89
+            1140 1902.89  1294.27 1887.13  1462.41 1831.41  1613.17 1738.42
+            1738.42 1613.17  1831.41 1462.41  1887.13 1294.27  1902.89 1140
+            1902.89 -1140  1887.13 -1294.27  1831.41 -1462.41  1738.42 -1613.17
+            1613.17 -1738.42  1462.41 -1831.41  1294.27 -1887.13  1140 -1902.89
+            -1140 -1902.89  -1294.27 -1887.13  -1462.41 -1831.41  -1613.17 -1738.42
+            -1738.42 -1613.17  -1831.41 -1462.41  -1887.13 -1294.27  -1902.89 -1140
+            -1902.89 1140))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_1600.000000x1600.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -800.951 550  -781.848 646.035  -727.449 727.449  -646.035 781.848
+            -549.999 800.95  550 800.951  646.035 781.848  727.449 727.449
+            781.848 646.035  800.95 549.999  800.951 -550  781.848 -646.035
+            727.449 -727.449  646.035 -781.848  549.999 -800.95  -550 -800.951
+            -646.035 -781.848  -727.449 -727.449  -781.848 -646.035  -800.95 -549.999
+            -800.951 550))
+      (shape (polygon B.Cu 0  -800.951 550  -781.848 646.035  -727.449 727.449  -646.035 781.848
+            -549.999 800.95  550 800.951  646.035 781.848  727.449 727.449
+            781.848 646.035  800.95 549.999  800.951 -550  781.848 -646.035
+            727.449 -727.449  646.035 -781.848  549.999 -800.95  -550 -800.951
+            -646.035 -781.848  -727.449 -727.449  -781.848 -646.035  -800.95 -549.999
+            -800.951 550))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_1700.000000x2000.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -850.951 750  -831.848 846.035  -777.449 927.449  -696.035 981.848
+            -599.999 1000.95  600 1000.95  696.035 981.848  777.449 927.449
+            831.848 846.035  850.95 749.999  850.951 -750  831.848 -846.035
+            777.449 -927.449  696.035 -981.848  599.999 -1000.95  -600 -1000.95
+            -696.035 -981.848  -777.449 -927.449  -831.848 -846.035  -850.95 -749.999
+            -850.951 750))
+      (shape (polygon B.Cu 0  -850.951 750  -831.848 846.035  -777.449 927.449  -696.035 981.848
+            -599.999 1000.95  600 1000.95  696.035 981.848  777.449 927.449
+            831.848 846.035  850.95 749.999  850.951 -750  831.848 -846.035
+            777.449 -927.449  696.035 -981.848  599.999 -1000.95  -600 -1000.95
+            -696.035 -981.848  -777.449 -927.449  -831.848 -846.035  -850.95 -749.999
+            -850.951 750))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net TR3
+      (pins INPUT3-1 TBD62003APG1-3)
+    )
+    (net GND
+      (pins INPUT3-2 J6-1 INPUT2-2 INPUT4-2 INPUT1-2 TBD62003APG1-8)
+    )
+    (net +24V
+      (pins J6-2 OUTPUT3-2 OUTPUT1-2 OUTPUT2-2 OUTPUT4-2 TBD62003APG1-9)
+    )
+    (net TR2
+      (pins INPUT2-1 TBD62003APG1-2)
+    )
+    (net O3
+      (pins OUTPUT3-1 TBD62003APG1-14)
+    )
+    (net TR4
+      (pins INPUT4-1 TBD62003APG1-4)
+    )
+    (net O1
+      (pins OUTPUT1-1 TBD62003APG1-16)
+    )
+    (net TR1
+      (pins INPUT1-1 TBD62003APG1-1)
+    )
+    (net O2
+      (pins OUTPUT2-1 TBD62003APG1-15)
+    )
+    (net O4
+      (pins OUTPUT4-1 TBD62003APG1-13)
+    )
+    (net "unconnected-(TBD62003APG1-I5-Pad5)"
+      (pins TBD62003APG1-5)
+    )
+    (net "unconnected-(TBD62003APG1-I6-Pad6)"
+      (pins TBD62003APG1-6)
+    )
+    (net "unconnected-(TBD62003APG1-I7-Pad7)"
+      (pins TBD62003APG1-7)
+    )
+    (net "unconnected-(TBD62003APG1-O7-Pad10)"
+      (pins TBD62003APG1-10)
+    )
+    (net "unconnected-(TBD62003APG1-O6-Pad11)"
+      (pins TBD62003APG1-11)
+    )
+    (net "unconnected-(TBD62003APG1-O5-Pad12)"
+      (pins TBD62003APG1-12)
+    )
+    (class kicad_default +24V GND O1 O2 O3 O4 TR1 TR2 TR3 TR4 "unconnected-(TBD62003APG1-I5-Pad5)"
+      "unconnected-(TBD62003APG1-I6-Pad6)" "unconnected-(TBD62003APG1-I7-Pad7)"
+      "unconnected-(TBD62003APG1-O5-Pad12)" "unconnected-(TBD62003APG1-O6-Pad11)"
+      "unconnected-(TBD62003APG1-O7-Pad10)"
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
