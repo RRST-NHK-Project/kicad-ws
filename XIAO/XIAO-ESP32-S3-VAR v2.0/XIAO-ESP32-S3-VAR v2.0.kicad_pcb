@@ -29041,7 +29041,7 @@
 		(at 87.7 59.4 -90)
 		(descr "Connector XT30 Vertical Cable Male, https://www.tme.eu/Document/7d9d972ae3468777f69ec2ee99897652/XT30U-M.pdf")
 		(tags "RC Connector XT30")
-		(property "Reference" "EXT1"
+		(property "Reference" "EXT"
 			(at 8.8 -0.2 0)
 			(layer "F.SilkS")
 			(uuid "778705a9-2cb9-4c47-952d-456ca9059a8c")
@@ -32535,6 +32535,19 @@
 		(layer "Edge.Cuts")
 		(uuid "dff9462f-1276-495d-9c40-d96188042e3b")
 	)
+	(gr_text "×  G S1 S2"
+		(at 83.74 41.35 90)
+		(layer "F.SilkS" knockout)
+		(uuid "c411a54e-8ba2-4b4f-bd92-e23c0670fc43")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Servo1"
 		(at 90.8 71.2 0)
 		(layer "F.SilkS")
@@ -32635,19 +32648,6 @@
 		(at 82.156 41.7545 90)
 		(layer "F.SilkS" knockout)
 		(uuid "fac683b8-b041-4d26-8c54-7a54a6dcb2ca")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.2)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "× G × S"
-		(at 83.7 41.5 90)
-		(layer "F.SilkS" knockout)
-		(uuid "c411a54e-8ba2-4b4f-bd92-e23c0670fc43")
 		(effects
 			(font
 				(size 1 1)
@@ -35275,7 +35275,7 @@
 				(xy 90.839049 63.842585) (xy 90.843379 63.846915) (xy 90.84338 63.846916) (xy 90.955184 63.95872)
 				(xy 90.955186 63.958721) (xy 90.95519 63.958724) (xy 91.021947 63.997266) (xy 91.021951 63.997267)
 				(xy 91.021952 63.997268) (xy 91.057033 64.017522) (xy 91.092112 64.037776) (xy 91.092114 64.037776)
-				(xy 91.092115 64.037777) (xy 91.244843 64.0787) (xy 91.402957 64.0787) (xy 92.141634 64.0787) (xy 92.208673 64.098385)
+				(xy 91.092115 64.037777) (xy 91.244843 64.0787) (xy 92.141634 64.0787) (xy 92.208673 64.098385)
 				(xy 92.254428 64.151189) (xy 92.264372 64.220347) (xy 92.252119 64.258995) (xy 92.174781 64.410776)
 				(xy 92.111522 64.605465) (xy 92.082014 64.791776) (xy 92.0795 64.807648) (xy 92.0795 65.012352)
 				(xy 92.082109 65.028824) (xy 92.111522 65.214534) (xy 92.174781 65.409223) (xy 92.238691 65.534653)
