@@ -93,8 +93,8 @@
 		(at 69.285 57.92 90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "INPUT3"
-			(at 1.5 4.3 90)
+		(property "Reference" "IN3"
+			(at 2.43 4.245 90)
 			(layer "F.SilkS")
 			(uuid "d518eab9-70ef-4c51-9044-1cd58b7c155f")
 			(effects
@@ -689,8 +689,8 @@
 		(at 69.285 49.42 90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "INPUT2"
-			(at 1.1 4.2 90)
+		(property "Reference" "IN2"
+			(at 2.53 4.275 90)
 			(layer "F.SilkS")
 			(uuid "f0a4244e-a9a9-4190-9fea-02bb6ed7b7c3")
 			(effects
@@ -976,8 +976,8 @@
 		(at 93.61 55.47 -90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "OUTPUT3"
-			(at 1.7 4.2 90)
+		(property "Reference" "OUT3"
+			(at -0.21 4.11 90)
 			(layer "F.SilkS")
 			(uuid "a6a617c0-1a2f-41b5-9e2e-511f0fdfbb0e")
 			(effects
@@ -1263,10 +1263,10 @@
 		(at 69.285 66.42 90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "INPUT4"
-			(at 1.5 4.3 90)
+		(property "Reference" "IN4"
+			(at 2.73 4.275 90)
 			(layer "F.SilkS")
-			(uuid "e0243dc5-d02d-4c45-bf48-be522f9633fd")
+			(uuid "f10ffab3-c630-4a1f-ae9a-09ce20681ae4")
 			(effects
 				(font
 					(size 1 1)
@@ -1277,7 +1277,7 @@
 		(property "Value" "INPUT4"
 			(at 1.25 4.6 90)
 			(layer "F.Fab")
-			(uuid "a404cdb4-a531-4e15-93ba-b4c2bf9a3583")
+			(uuid "75467da8-2294-4b99-9859-01ef785285cc")
 			(effects
 				(font
 					(size 1 1)
@@ -1289,7 +1289,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a590e443-f591-40b7-b5a7-305befe63c71")
+			(uuid "a43f9efd-5d2f-4bc2-a292-79e4db6b1f91")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1300,7 +1300,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b733b083-0e2d-4109-acfa-43f4e452f640")
+			(uuid "d3932515-d10a-4b0b-822f-e9e83e6dc6b8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1550,8 +1550,8 @@
 		(at 93.61 38.47 -90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "OUTPUT1"
-			(at -0.1 4.2 90)
+		(property "Reference" "OUT1"
+			(at -0.23 4.17 90)
 			(layer "F.SilkS")
 			(uuid "12780b71-76cd-4311-94ed-1e3354aef63c")
 			(effects
@@ -1837,7 +1837,7 @@
 		(at 69.285 40.92 90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "INPUT1"
+		(property "Reference" "IN1"
 			(at 2.6 4.3 90)
 			(layer "F.SilkS")
 			(uuid "28dfe6f3-d22a-428e-a9d2-4b3ba83a4e01")
@@ -2124,8 +2124,8 @@
 		(at 93.61 46.97 -90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "OUTPUT2"
-			(at 1.6 4.1 90)
+		(property "Reference" "OUT2"
+			(at -0.36 4.11 90)
 			(layer "F.SilkS")
 			(uuid "43f72cab-90fe-4019-91be-f7149418e7bc")
 			(effects
@@ -2411,8 +2411,8 @@
 		(at 93.61 63.97 -90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
-		(property "Reference" "OUTPUT4"
-			(at 1.2 4.1 90)
+		(property "Reference" "OUT4"
+			(at -0.24 4.16 90)
 			(layer "F.SilkS")
 			(uuid "01702783-614f-4fb8-ad06-b6ad891281ef")
 			(effects
@@ -2699,13 +2699,13 @@
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "TBD62003APG1"
-			(at 3.805 8.89 90)
+			(at 3.815 -2.13 0)
 			(layer "F.SilkS")
 			(uuid "be87c083-d923-4143-91d1-ca52fd2d8a33")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 1 0.8)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -3108,7 +3108,7 @@
 		(uuid "d0469cd6-8d8a-4c5b-a4be-b0af37a8805e")
 	)
 	(gr_text "+ -"
-		(at 89.91 44.97 90)
+		(at 89.91 43.55 90)
 		(layer "F.SilkS" knockout)
 		(uuid "ee6e0c0b-111b-4598-871b-be5d7694a4f7")
 		(effects
@@ -3120,10 +3120,85 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "+ -"
+		(at 89.91 69.1 90)
+		(layer "F.SilkS" knockout)
+		(uuid "167080dd-01ca-436a-975f-be319ff07352")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+ -"
+		(at 89.93 51.98 90)
+		(layer "F.SilkS" knockout)
+		(uuid "63e5f615-e187-48ab-b7d4-32e1f0a16b4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+ -"
+		(at 89.94 60.61 90)
+		(layer "F.SilkS" knockout)
+		(uuid "929bdd9c-ccbe-4107-afee-047e2e5c3eb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "S G"
-		(at 73.685 42.32 90)
+		(at 73.64 40.97 90)
 		(layer "F.SilkS" knockout)
 		(uuid "730cca1e-ed8e-4714-b36d-b1d905dd8191")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "S G"
+		(at 73.67 49.69 90)
+		(layer "F.SilkS" knockout)
+		(uuid "5f967e2c-0805-42fd-9f9b-7db35f2a6415")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "S G"
+		(at 73.67 66.46 90)
+		(layer "F.SilkS" knockout)
+		(uuid "9a8b3f59-c97f-41c9-ad0d-0a07d963c3b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "S G"
+		(at 73.68 58.13 90)
+		(layer "F.SilkS" knockout)
+		(uuid "24f73cae-b077-462f-840d-d4abc6592fa1")
 		(effects
 			(font
 				(size 1 1)
@@ -3220,7 +3295,7 @@
 		(uuid "57976234-2975-4566-88c6-5f81059fb0ab")
 	)
 	(via
-		(at 84 37)
+		(at 83.13 35.87)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
