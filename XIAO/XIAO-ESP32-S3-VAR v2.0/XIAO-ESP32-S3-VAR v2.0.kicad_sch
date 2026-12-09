@@ -2717,7 +2717,7 @@
 			)
 		)
 	)
-	(global_label "ENC1_A"
+	(global_label "ENC1_A{slash}TR1"
 		(shape input)
 		(at 96.52 36.83 0)
 		(fields_autoplaced yes)
@@ -2729,7 +2729,7 @@
 		)
 		(uuid "1cdb3557-1e2b-4da5-b136-2f283e0290e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.5204 36.83 0)
+			(at 111.298 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2765,7 +2765,7 @@
 			)
 		)
 	)
-	(global_label "ENC1_B{slash}TR"
+	(global_label "ENC1_B{slash}TR2"
 		(shape input)
 		(at 59.69 111.76 0)
 		(fields_autoplaced yes)
@@ -2777,7 +2777,7 @@
 		)
 		(uuid "1eab19da-ddca-4aa8-adaf-bb263ebfe117")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.4399 111.76 0)
+			(at 74.6494 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3149,7 +3149,7 @@
 			)
 		)
 	)
-	(global_label "ENC1_A"
+	(global_label "ENC1_A{slash}TR1"
 		(shape input)
 		(at 59.69 109.22 0)
 		(fields_autoplaced yes)
@@ -3161,7 +3161,7 @@
 		)
 		(uuid "597149b8-69bc-4071-b078-e8594d7186df")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 69.6904 109.22 0)
+			(at 74.468 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3557,7 +3557,7 @@
 			)
 		)
 	)
-	(global_label "ENC1_B{slash}TR"
+	(global_label "ENC1_B{slash}TR2"
 		(shape input)
 		(at 96.52 39.37 0)
 		(fields_autoplaced yes)
@@ -3569,7 +3569,7 @@
 		)
 		(uuid "a786dfaf-f0a3-45fb-86a2-ed8593536a8c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.2699 39.37 0)
+			(at 111.4794 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
